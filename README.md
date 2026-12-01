@@ -51,7 +51,7 @@ Ecosystem simulation with multi-species inheritance and dynamic environments.
 <tr>
 <td width="50%" valign="top">
 
-**Cloud-Native AI Harness**<br>
+**[Cloud-Native AI Harness](https://github.com/dabete/Cloud-Native-AI-Harness)**<br>
 <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" /><br>
 Runs and orchestrates AI agents in the cloud.
 
